@@ -24,7 +24,7 @@ const hash = hashPasswordScrypt(pwd);
 const secret = generateSessionSecret();
 
 console.log("\nCopy these into your local .env AND your Netlify Site Environment Variables:\n");
-console.log(`ADMIN_USERNAME=ucu-admin`);
+console.log(`ADMIN_USERNAME=your-admin-username`);
 console.log(`ADMIN_PASSWORD_HASH=${hash}`);
 console.log(`AUTH_SESSION_SECRET=${secret}`);
 console.log("");

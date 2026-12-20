@@ -49,7 +49,7 @@ git push -u origin main
    - **Publish directory:** `dist`
    - **Functions directory:** `netlify/functions`
 3. Before or right after deploying, go to **Site configuration → Environment variables** and add:
-   - `ADMIN_USERNAME` (e.g. `ucu-admin`)
+   - `ADMIN_USERNAME` (e.g. `your-admin-username`)
    - `ADMIN_PASSWORD_HASH` (the `scrypt$...` string from `npm run hash-password`)
    - `AUTH_SESSION_SECRET` (the 64-char hex secret from `npm run hash-password`)
 4. **(Optional — 2-Way GitHub Sync from Live Site):** To also push live Netlify Admin edits & uploaded images straight back to GitHub with one click inside **Admin → Settings**, add:
