@@ -1,0 +1,4662 @@
+{
+  "meta": {
+    "name": "Uganda Christian University Main Campus",
+    "imageWidth": 1024,
+    "imageHeight": 512,
+    "pixelScaleMeters": 0.55,
+    "baseLawnColor": "#538135"
+  },
+  "boundary": [
+    [
+      419,
+      13
+    ],
+    [
+      446,
+      13
+    ],
+    [
+      493,
+      56
+    ],
+    [
+      550,
+      85
+    ],
+    [
+      599,
+      103
+    ],
+    [
+      646,
+      110
+    ],
+    [
+      734,
+      115
+    ],
+    [
+      829,
+      125
+    ],
+    [
+      946,
+      235
+    ],
+    [
+      986,
+      283
+    ],
+    [
+      1009,
+      321
+    ],
+    [
+      1014,
+      345
+    ],
+    [
+      1009,
+      362
+    ],
+    [
+      908,
+      402
+    ],
+    [
+      766,
+      444
+    ],
+    [
+      688,
+      460
+    ],
+    [
+      596,
+      474
+    ],
+    [
+      549,
+      478
+    ],
+    [
+      488,
+      478
+    ],
+    [
+      388,
+      466
+    ],
+    [
+      279,
+      444
+    ],
+    [
+      201,
+      422
+    ],
+    [
+      9,
+      354
+    ],
+    [
+      25,
+      303
+    ],
+    [
+      69,
+      241
+    ],
+    [
+      129,
+      167
+    ],
+    [
+      132,
+      152
+    ],
+    [
+      126,
+      137
+    ],
+    [
+      166,
+      65
+    ],
+    [
+      184,
+      52
+    ],
+    [
+      198,
+      54
+    ],
+    [
+      211,
+      48
+    ],
+    [
+      237,
+      19
+    ],
+    [
+      277,
+      15
+    ]
+  ],
+  "buildings": [
+    {
+      "id": "bldg-01",
+      "points": [
+        [
+          186,
+          71
+        ],
+        [
+          201,
+          72
+        ],
+        [
+          199,
+          94
+        ],
+        [
+          184,
+          93
+        ]
+      ],
+      "floors": 2,
+      "height": 7,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#d5c9af"
+    },
+    {
+      "id": "bldg-02",
+      "points": [
+        [
+          253,
+          33
+        ],
+        [
+          269,
+          47
+        ],
+        [
+          257,
+          60
+        ],
+        [
+          242,
+          45
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#cc6660"
+    },
+    {
+      "id": "bldg-03",
+      "points": [
+        [
+          278,
+          34
+        ],
+        [
+          283,
+          39
+        ],
+        [
+          276,
+          46
+        ],
+        [
+          271,
+          41
+        ]
+      ],
+      "floors": 1,
+      "height": 3.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#b3735b"
+    },
+    {
+      "id": "bldg-04",
+      "points": [
+        [
+          295,
+          12
+        ],
+        [
+          305,
+          22
+        ],
+        [
+          295,
+          33
+        ],
+        [
+          284,
+          23
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#7a543e"
+    },
+    {
+      "id": "bldg-05",
+      "points": [
+        [
+          342,
+          27
+        ],
+        [
+          355,
+          27
+        ],
+        [
+          355,
+          40
+        ],
+        [
+          342,
+          40
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#ba6a64"
+    },
+    {
+      "id": "bldg-06",
+      "points": [
+        [
+          314,
+          48
+        ],
+        [
+          328,
+          43
+        ],
+        [
+          336,
+          61
+        ],
+        [
+          322,
+          66
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#ddc5aa"
+    },
+    {
+      "id": "bldg-07",
+      "points": [
+        [
+          255,
+          76
+        ],
+        [
+          272,
+          89
+        ],
+        [
+          264,
+          98
+        ],
+        [
+          248,
+          85
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#df9575"
+    },
+    {
+      "id": "bldg-08",
+      "points": [
+        [
+          298,
+          79
+        ],
+        [
+          311,
+          90
+        ],
+        [
+          305,
+          96
+        ],
+        [
+          292,
+          86
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d38b6f"
+    },
+    {
+      "id": "bldg-09",
+      "points": [
+        [
+          288,
+          94
+        ],
+        [
+          302,
+          107
+        ],
+        [
+          294,
+          116
+        ],
+        [
+          280,
+          103
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#e18d6e"
+    },
+    {
+      "id": "bldg-10",
+      "points": [
+        [
+          347,
+          78
+        ],
+        [
+          355,
+          84
+        ],
+        [
+          358,
+          82
+        ],
+        [
+          363,
+          92
+        ],
+        [
+          349,
+          102
+        ],
+        [
+          342,
+          93
+        ],
+        [
+          345,
+          90
+        ],
+        [
+          338,
+          84
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "hipped",
+      "frontSide": 3,
+      "roofColor": "#a6a49c"
+    },
+    {
+      "id": "bldg-11",
+      "points": [
+        [
+          323,
+          121
+        ],
+        [
+          345,
+          135
+        ],
+        [
+          336,
+          147
+        ],
+        [
+          315,
+          134
+        ]
+      ],
+      "floors": 1,
+      "height": 5,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#c26b5d"
+    },
+    {
+      "id": "bldg-12",
+      "points": [
+        [
+          330,
+          164
+        ],
+        [
+          369,
+          154
+        ],
+        [
+          371,
+          164
+        ],
+        [
+          332,
+          174
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#dc7d70"
+    },
+    {
+      "id": "bldg-13",
+      "points": [
+        [
+          254,
+          144
+        ],
+        [
+          286,
+          175
+        ],
+        [
+          276,
+          185
+        ],
+        [
+          244,
+          154
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#708e91",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "Post Graduate Library",
+      "description": "",
+      "type": "",
+      "icon": "building-2"
+    },
+    {
+      "id": "bldg-14",
+      "points": [
+        [
+          245,
+          163
+        ],
+        [
+          264,
+          182
+        ],
+        [
+          255,
+          192
+        ],
+        [
+          236,
+          172
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#637a7c",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-15",
+      "points": [
+        [
+          143.1,
+          190.1
+        ],
+        [
+          157.1,
+          193.1
+        ],
+        [
+          156.1,
+          198.1
+        ],
+        [
+          142.1,
+          196.1
+        ]
+      ],
+      "floors": 1,
+      "height": 3.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d9a07c"
+    },
+    {
+      "id": "bldg-16",
+      "points": [
+        [
+          163,
+          189
+        ],
+        [
+          215,
+          204
+        ],
+        [
+          209,
+          222
+        ],
+        [
+          197,
+          219
+        ],
+        [
+          200,
+          207
+        ],
+        [
+          174,
+          200
+        ],
+        [
+          170,
+          211
+        ],
+        [
+          159,
+          207
+        ]
+      ],
+      "floors": 2,
+      "height": 7.6,
+      "roofType": "hipped",
+      "frontSide": 4,
+      "roofColor": "#b38c79",
+      "name": "Bishop Tucker Building",
+      "description": "",
+      "type": "Church/Chapel",
+      "icon": "church",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-17",
+      "points": [
+        [
+          330,
+          197
+        ],
+        [
+          342,
+          206
+        ],
+        [
+          336,
+          214
+        ],
+        [
+          323,
+          205
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d99673"
+    },
+    {
+      "id": "bldg-18",
+      "points": [
+        [
+          313,
+          213
+        ],
+        [
+          323,
+          221
+        ],
+        [
+          313,
+          231
+        ],
+        [
+          302,
+          222
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#d6896c"
+    },
+    {
+      "id": "bldg-19",
+      "points": [
+        [
+          361,
+          222
+        ],
+        [
+          381,
+          223
+        ],
+        [
+          380,
+          233
+        ],
+        [
+          360,
+          233
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#da8f6e"
+    },
+    {
+      "id": "bldg-20",
+      "points": [
+        [
+          274,
+          236
+        ],
+        [
+          296,
+          249
+        ],
+        [
+          288,
+          261
+        ],
+        [
+          266,
+          247
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#9b988a",
+      "name": "Alan Galpin Clinic",
+      "description": "",
+      "type": "Other",
+      "icon": "map-pin",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-21",
+      "points": [
+        [
+          120,
+          212
+        ],
+        [
+          150,
+          221
+        ],
+        [
+          147,
+          230
+        ],
+        [
+          117,
+          221
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d48d72",
+      "name": "DRPI",
+      "description": "",
+      "type": "Office",
+      "icon": "briefcase",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-22",
+      "points": [
+        [
+          106,
+          221
+        ],
+        [
+          125,
+          225
+        ],
+        [
+          121,
+          235
+        ],
+        [
+          105,
+          229
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#d0876f",
+      "name": "Communications Office",
+      "description": "",
+      "type": "Office",
+      "icon": "briefcase",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-23",
+      "points": [
+        [
+          88,
+          235
+        ],
+        [
+          115,
+          245
+        ],
+        [
+          111,
+          256
+        ],
+        [
+          84,
+          246
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d87e68"
+    },
+    {
+      "id": "bldg-24",
+      "points": [
+        [
+          371,
+          109
+        ],
+        [
+          382,
+          115
+        ],
+        [
+          379,
+          121
+        ],
+        [
+          368,
+          115
+        ]
+      ],
+      "floors": 1,
+      "height": 3.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d78c6c"
+    },
+    {
+      "id": "bldg-25",
+      "points": [
+        [
+          384,
+          115
+        ],
+        [
+          402,
+          124
+        ],
+        [
+          396,
+          134
+        ],
+        [
+          378,
+          124
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#e29675"
+    },
+    {
+      "id": "bldg-26",
+      "points": [
+        [
+          381,
+          146
+        ],
+        [
+          401,
+          152
+        ],
+        [
+          398,
+          160
+        ],
+        [
+          378,
+          154
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d4736a"
+    },
+    {
+      "id": "bldg-27",
+      "points": [
+        [
+          437,
+          151
+        ],
+        [
+          456,
+          151
+        ],
+        [
+          456,
+          165
+        ],
+        [
+          437,
+          165
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#cb5e5d"
+    },
+    {
+      "id": "bldg-28",
+      "points": [
+        [
+          436,
+          184
+        ],
+        [
+          467,
+          187
+        ],
+        [
+          466,
+          196
+        ],
+        [
+          435,
+          193
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#bf595c"
+    },
+    {
+      "id": "bldg-29",
+      "points": [
+        [
+          377,
+          196
+        ],
+        [
+          390,
+          196
+        ],
+        [
+          390,
+          194
+        ],
+        [
+          404,
+          195
+        ],
+        [
+          403,
+          205
+        ],
+        [
+          389,
+          205
+        ],
+        [
+          389,
+          202
+        ],
+        [
+          376,
+          202
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 4,
+      "roofColor": "#d3886d"
+    },
+    {
+      "id": "bldg-30",
+      "points": [
+        [
+          458,
+          211
+        ],
+        [
+          479,
+          213
+        ],
+        [
+          478,
+          222
+        ],
+        [
+          457,
+          220
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d28b6f",
+      "name": "Honors College",
+      "description": "",
+      "type": "Hall",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-31",
+      "points": [
+        [
+          443,
+          224
+        ],
+        [
+          460,
+          225
+        ],
+        [
+          459,
+          234
+        ],
+        [
+          442,
+          233
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#da9373"
+    },
+    {
+      "id": "bldg-32",
+      "points": [
+        [
+          409,
+          235
+        ],
+        [
+          437,
+          237
+        ],
+        [
+          436,
+          247
+        ],
+        [
+          408,
+          245
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d78d73"
+    },
+    {
+      "id": "bldg-33",
+      "points": [
+        [
+          483,
+          235
+        ],
+        [
+          494,
+          237
+        ],
+        [
+          492,
+          246
+        ],
+        [
+          481,
+          244
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#c7c2af"
+    },
+    {
+      "id": "bldg-34",
+      "points": [
+        [
+          619,
+          122
+        ],
+        [
+          640,
+          122
+        ],
+        [
+          640,
+          140
+        ],
+        [
+          619,
+          140
+        ]
+      ],
+      "floors": 1,
+      "height": 5,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#a8786a"
+    },
+    {
+      "id": "bldg-35",
+      "points": [
+        [
+          622,
+          202
+        ],
+        [
+          638,
+          200
+        ],
+        [
+          640,
+          211
+        ],
+        [
+          624,
+          215
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#b06f5e"
+    },
+    {
+      "id": "bldg-36",
+      "points": [
+        [
+          669,
+          204
+        ],
+        [
+          686,
+          204
+        ],
+        [
+          685,
+          212
+        ],
+        [
+          669,
+          211
+        ]
+      ],
+      "floors": 1,
+      "height": 3.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#b67155"
+    },
+    {
+      "id": "bldg-37",
+      "points": [
+        [
+          621,
+          231
+        ],
+        [
+          660,
+          226
+        ],
+        [
+          662,
+          238
+        ],
+        [
+          623,
+          243
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#988077"
+    },
+    {
+      "id": "bldg-40",
+      "points": [
+        [
+          798.9,
+          167.5
+        ],
+        [
+          811.6,
+          165.2
+        ],
+        [
+          811.6,
+          168.5
+        ],
+        [
+          825.7,
+          166.3
+        ],
+        [
+          826.8,
+          176
+        ],
+        [
+          800.8,
+          179.3
+        ]
+      ],
+      "floors": 4,
+      "height": 4.4,
+      "roofType": "hipped",
+      "frontSide": 4,
+      "roofColor": "#d2866f",
+      "name": "School of Journalism",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-42",
+      "points": [
+        [
+          868,
+          202
+        ],
+        [
+          882,
+          197
+        ],
+        [
+          890,
+          211
+        ],
+        [
+          876,
+          217
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#bc9b88"
+    },
+    {
+      "id": "bldg-43",
+      "points": [
+        [
+          793,
+          233
+        ],
+        [
+          835,
+          218
+        ],
+        [
+          839,
+          229
+        ],
+        [
+          797,
+          244
+        ]
+      ],
+      "floors": 2,
+      "height": 8,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#ddd7bc"
+    },
+    {
+      "id": "bldg-44",
+      "points": [
+        [
+          887,
+          273
+        ],
+        [
+          929,
+          255
+        ],
+        [
+          933,
+          265
+        ],
+        [
+          891,
+          283
+        ]
+      ],
+      "floors": 2,
+      "height": 7.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d5c7a2",
+      "name": "Tech Park",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-45",
+      "points": [
+        [
+          71,
+          264
+        ],
+        [
+          92,
+          272
+        ],
+        [
+          88,
+          282
+        ],
+        [
+          67,
+          274
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#e2ab87"
+    },
+    {
+      "id": "bldg-46",
+      "points": [
+        [
+          104,
+          271
+        ],
+        [
+          117,
+          276
+        ],
+        [
+          120,
+          267
+        ],
+        [
+          128,
+          270
+        ],
+        [
+          124,
+          279
+        ],
+        [
+          147,
+          287
+        ],
+        [
+          143,
+          297
+        ],
+        [
+          101,
+          281
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "gabled",
+      "frontSide": 6,
+      "roofColor": "#e09977",
+      "name": "School of Education",
+      "description": "",
+      "type": "Admin block",
+      "icon": "landmark",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-47",
+      "points": [
+        [
+          229,
+          271
+        ],
+        [
+          240,
+          274
+        ],
+        [
+          228,
+          315
+        ],
+        [
+          232,
+          316
+        ],
+        [
+          229,
+          326
+        ],
+        [
+          174,
+          309
+        ],
+        [
+          176,
+          300
+        ],
+        [
+          204,
+          307
+        ],
+        [
+          209,
+          283
+        ],
+        [
+          218,
+          285
+        ],
+        [
+          214,
+          305
+        ],
+        [
+          220,
+          307
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 4,
+      "roofColor": "#e19575",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "Accounts Office",
+      "description": "",
+      "type": "",
+      "icon": "map-pin"
+    },
+    {
+      "id": "bldg-48",
+      "points": [
+        [
+          260,
+          281
+        ],
+        [
+          282,
+          288
+        ],
+        [
+          271,
+          319
+        ],
+        [
+          250,
+          311
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#e2d9c3",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "Nkoyoyo Hall",
+      "description": "",
+      "type": "Church/Chapel",
+      "icon": "church"
+    },
+    {
+      "id": "bldg-49",
+      "points": [
+        [
+          316,
+          270
+        ],
+        [
+          347,
+          282
+        ],
+        [
+          343,
+          290
+        ],
+        [
+          312,
+          278
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#dd8c6e",
+      "name": "UCU Counseling Department",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-50",
+      "points": [
+        [
+          300,
+          302
+        ],
+        [
+          313,
+          306
+        ],
+        [
+          312,
+          308
+        ],
+        [
+          345,
+          317
+        ],
+        [
+          341,
+          328
+        ],
+        [
+          308,
+          319
+        ],
+        [
+          307,
+          322
+        ],
+        [
+          295,
+          318
+        ]
+      ],
+      "floors": 2,
+      "height": 7.4,
+      "roofType": "gabled",
+      "frontSide": 4,
+      "roofColor": "#cecdb6",
+      "name": "M Block",
+      "description": "",
+      "type": "Lecture block",
+      "icon": "graduation-cap",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-51",
+      "points": [
+        [
+          245,
+          333
+        ],
+        [
+          283,
+          341
+        ],
+        [
+          280,
+          352
+        ],
+        [
+          242,
+          344
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#dd9472",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "School of Law",
+      "description": "",
+      "type": "Admin block",
+      "icon": "landmark"
+    },
+    {
+      "id": "bldg-52",
+      "points": [
+        [
+          300,
+          331
+        ],
+        [
+          345,
+          342
+        ],
+        [
+          342,
+          353
+        ],
+        [
+          297,
+          341
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#df8f6e",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "Admissions Office",
+      "description": "",
+      "type": "Admin block",
+      "icon": "landmark"
+    },
+    {
+      "id": "bldg-53",
+      "points": [
+        [
+          295,
+          354
+        ],
+        [
+          346,
+          367
+        ],
+        [
+          343,
+          378
+        ],
+        [
+          292,
+          364
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#e19574",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "name": "Post Graduate Office",
+      "description": "",
+      "type": "Office",
+      "icon": "briefcase"
+    },
+    {
+      "id": "bldg-54",
+      "points": [
+        [
+          291,
+          381
+        ],
+        [
+          322,
+          387
+        ],
+        [
+          319,
+          400
+        ],
+        [
+          289,
+          394
+        ]
+      ],
+      "floors": 1,
+      "height": 5.2,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#e39270",
+      "name": "Save the Mothers",
+      "description": "",
+      "type": "Lecture block",
+      "icon": "graduation-cap",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-55",
+      "points": [
+        [
+          331,
+          419
+        ],
+        [
+          342,
+          419
+        ],
+        [
+          342,
+          429
+        ],
+        [
+          331,
+          429
+        ]
+      ],
+      "floors": 1,
+      "height": 3.6,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#c28671",
+      "name": "Canteens Washroom",
+      "description": "",
+      "type": "Washroom",
+      "icon": "bath",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-56",
+      "points": [
+        [
+          354,
+          267
+        ],
+        [
+          384,
+          267
+        ],
+        [
+          384,
+          284
+        ],
+        [
+          354,
+          284
+        ]
+      ],
+      "floors": 2,
+      "height": 8.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#a2bfe1",
+      "name": "Computer Labs",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-57",
+      "points": [
+        [
+          384,
+          264
+        ],
+        [
+          432,
+          265
+        ],
+        [
+          432,
+          286
+        ],
+        [
+          384,
+          285
+        ]
+      ],
+      "floors": 3,
+      "height": 10.2,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d3d2bb",
+      "name": "N Block",
+      "description": "Large twin-roof hall hosting university assemblies, chapel gatherings, and lectures.",
+      "type": "Hall",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        },
+        {
+          "floor": 3,
+          "label": "2nd Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-58",
+      "points": [
+        [
+          351,
+          310
+        ],
+        [
+          385,
+          310
+        ],
+        [
+          385,
+          308
+        ],
+        [
+          404,
+          308
+        ],
+        [
+          404,
+          324
+        ],
+        [
+          385,
+          324
+        ],
+        [
+          385,
+          326
+        ],
+        [
+          351,
+          326
+        ]
+      ],
+      "floors": 2,
+      "height": 7.8,
+      "roofType": "gabled",
+      "frontSide": 6,
+      "roofColor": "#d1cdae",
+      "name": "K Block",
+      "description": "",
+      "type": "Lecture block",
+      "icon": "graduation-cap",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-59",
+      "points": [
+        [
+          459,
+          267
+        ],
+        [
+          489,
+          268
+        ],
+        [
+          489,
+          289
+        ],
+        [
+          479,
+          289
+        ],
+        [
+          479,
+          304
+        ],
+        [
+          504,
+          304
+        ],
+        [
+          505,
+          300
+        ],
+        [
+          528,
+          301
+        ],
+        [
+          527,
+          314
+        ],
+        [
+          524,
+          314
+        ],
+        [
+          523,
+          331
+        ],
+        [
+          453,
+          328
+        ],
+        [
+          455,
+          304
+        ],
+        [
+          457,
+          304
+        ]
+      ],
+      "floors": 3,
+      "height": 12,
+      "roofType": "hipped",
+      "frontSide": 10,
+      "roofColor": "#81676a",
+      "name": "Ham Mukasa Library",
+      "description": "Library and UIS",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        },
+        {
+          "floor": 3,
+          "label": "2nd Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-60",
+      "points": [
+        [
+          361,
+          344
+        ],
+        [
+          371,
+          344
+        ],
+        [
+          371,
+          351
+        ],
+        [
+          361,
+          351
+        ]
+      ],
+      "floors": 1,
+      "height": 3.4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#a56c5b",
+      "name": "Church Relations",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-61",
+      "points": [
+        [
+          376,
+          345
+        ],
+        [
+          392,
+          345
+        ],
+        [
+          392,
+          352
+        ],
+        [
+          376,
+          352
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#d3916e",
+      "name": "Robotics Lab",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-62",
+      "points": [
+        [
+          408,
+          343
+        ],
+        [
+          424,
+          343
+        ],
+        [
+          424,
+          356
+        ],
+        [
+          408,
+          356
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#bf8a6a",
+      "name": "Department of Computing and Technology",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-63",
+      "points": [
+        [
+          429,
+          344
+        ],
+        [
+          437,
+          344
+        ],
+        [
+          439,
+          357
+        ],
+        [
+          430,
+          357
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#b45956"
+    },
+    {
+      "id": "bldg-64",
+      "points": [
+        [
+          373,
+          382
+        ],
+        [
+          414,
+          380
+        ],
+        [
+          416,
+          395
+        ],
+        [
+          372,
+          396
+        ]
+      ],
+      "floors": 2,
+      "height": 6.8,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#df8668",
+      "name": "Mirembe Block",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-65",
+      "points": [
+        [
+          384,
+          430
+        ],
+        [
+          399,
+          430
+        ],
+        [
+          399,
+          446
+        ],
+        [
+          384,
+          446
+        ]
+      ],
+      "floors": 1,
+      "height": 4.2,
+      "roofType": "gabled",
+      "frontSide": 0,
+      "roofColor": "#9e8575",
+      "name": "Canteens",
+      "description": "",
+      "type": "Canteen",
+      "icon": "utensils",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-66",
+      "points": [
+        [
+          400,
+          429
+        ],
+        [
+          409,
+          429
+        ],
+        [
+          409,
+          449
+        ],
+        [
+          400,
+          449
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 0,
+      "roofColor": "#bda087",
+      "name": "Guild Canteen",
+      "description": "",
+      "type": "Canteen",
+      "icon": "utensils",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-67",
+      "points": [
+        [
+          423,
+          439
+        ],
+        [
+          432,
+          439
+        ],
+        [
+          432,
+          453
+        ],
+        [
+          422,
+          453
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 0,
+      "roofColor": "#d07b62"
+    },
+    {
+      "id": "bldg-68",
+      "points": [
+        [
+          435,
+          444
+        ],
+        [
+          451,
+          445
+        ],
+        [
+          451,
+          455
+        ],
+        [
+          435,
+          454
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 0,
+      "roofColor": "#d88b71",
+      "name": "UCU Police",
+      "description": "",
+      "type": "Police/Security",
+      "icon": "shield",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-69",
+      "points": [
+        [
+          567,
+          302
+        ],
+        [
+          575,
+          302
+        ],
+        [
+          574,
+          316
+        ],
+        [
+          566,
+          316
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#ce996f",
+      "name": "Guild Office",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-70",
+      "points": [
+        [
+          565,
+          322
+        ],
+        [
+          572,
+          322
+        ],
+        [
+          572,
+          331
+        ],
+        [
+          565,
+          331
+        ]
+      ],
+      "floors": 1,
+      "height": 3.4,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#d09a75",
+      "name": "Guild Boardroom",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-71",
+      "points": [
+        [
+          554,
+          354
+        ],
+        [
+          563,
+          354
+        ],
+        [
+          563,
+          364
+        ],
+        [
+          554,
+          364
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "hipped",
+      "frontSide": 0,
+      "roofColor": "#cc9571",
+      "name": "Security Office",
+      "description": "",
+      "type": "Police/Security",
+      "icon": "shield",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-72",
+      "points": [
+        [
+          581,
+          352
+        ],
+        [
+          588,
+          352
+        ],
+        [
+          588,
+          362
+        ],
+        [
+          581,
+          362
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#c67568"
+    },
+    {
+      "id": "bldg-73",
+      "points": [
+        [
+          580,
+          364
+        ],
+        [
+          587,
+          364
+        ],
+        [
+          587,
+          375
+        ],
+        [
+          580,
+          375
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "gabled",
+      "frontSide": 1,
+      "roofColor": "#d47265",
+      "name": "Power Station",
+      "description": "",
+      "type": "Other",
+      "icon": "map-pin",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-74",
+      "points": [
+        [
+          574,
+          379
+        ],
+        [
+          592,
+          379
+        ],
+        [
+          592,
+          393
+        ],
+        [
+          574,
+          393
+        ]
+      ],
+      "floors": 1,
+      "height": 4.6,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#cd6e60",
+      "name": "Sport Washrooms",
+      "description": "",
+      "type": "Washroom",
+      "icon": "bath",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-75",
+      "points": [
+        [
+          617,
+          280
+        ],
+        [
+          655,
+          274
+        ],
+        [
+          662,
+          311
+        ],
+        [
+          624,
+          317
+        ]
+      ],
+      "floors": 1,
+      "height": 4.5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#dfdabd",
+      "name": "Janan Luwum Dinnnig Hall",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-76",
+      "points": [
+        [
+          630,
+          346
+        ],
+        [
+          660,
+          344
+        ],
+        [
+          661,
+          355
+        ],
+        [
+          631,
+          357
+        ]
+      ],
+      "floors": 1,
+      "height": 5,
+      "roofType": "hipped",
+      "frontSide": 0,
+      "roofColor": "#c5695f",
+      "name": "UCU Gym and Sport Office",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-77",
+      "points": [
+        [
+          636,
+          367
+        ],
+        [
+          666,
+          361
+        ],
+        [
+          668,
+          371
+        ],
+        [
+          638,
+          377
+        ]
+      ],
+      "floors": 1,
+      "height": 5,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#cb6b60",
+      "name": "Fashion Lab",
+      "description": "",
+      "type": "",
+      "icon": "building-2",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-78",
+      "points": [
+        [
+          640,
+          390
+        ],
+        [
+          664,
+          384
+        ],
+        [
+          666,
+          393
+        ],
+        [
+          642,
+          399
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "hipped",
+      "frontSide": 2,
+      "roofColor": "#cc7465"
+    },
+    {
+      "id": "bldg-79",
+      "points": [
+        [
+          681,
+          260
+        ],
+        [
+          754,
+          247
+        ],
+        [
+          770,
+          317
+        ],
+        [
+          758,
+          320
+        ],
+        [
+          744,
+          262
+        ],
+        [
+          709,
+          268
+        ],
+        [
+          707,
+          264
+        ],
+        [
+          695,
+          266
+        ],
+        [
+          705,
+          329
+        ],
+        [
+          693,
+          331
+        ]
+      ],
+      "floors": 3,
+      "height": 11.2,
+      "roofType": "gabled",
+      "frontSide": 5,
+      "roofColor": "#ded6b9",
+      "name": "Sabiti Girls Residence Hall",
+      "description": "Three-wing courtyard residence block overlooking the athletics track.",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        },
+        {
+          "floor": 3,
+          "label": "2nd Floor",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "bldg-80",
+      "points": [
+        [
+          770,
+          247
+        ],
+        [
+          782,
+          245
+        ],
+        [
+          799,
+          303
+        ],
+        [
+          786,
+          306
+        ]
+      ],
+      "floors": 3,
+      "height": 11,
+      "roofType": "gabled",
+      "frontSide": 3,
+      "roofColor": "#e1d8bb",
+      "name": "Nsibambi Male Hall of Residence",
+      "description": "",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        },
+        {
+          "floor": 2,
+          "label": "1st Floor",
+          "note": ""
+        },
+        {
+          "floor": 3,
+          "label": "2nd Floor",
+          "note": ""
+        }
+      ],
+      "frontPhoto": "/uploads/front_media-1797473398287-c67ad3c8.jpg"
+    },
+    {
+      "id": "bldg-81",
+      "points": [
+        [
+          854,
+          313
+        ],
+        [
+          860,
+          312
+        ],
+        [
+          861,
+          320
+        ],
+        [
+          855,
+          321
+        ]
+      ],
+      "floors": 1,
+      "height": 3,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#8c8d65"
+    },
+    {
+      "id": "bldg-82",
+      "points": [
+        [
+          864,
+          308
+        ],
+        [
+          873,
+          306
+        ],
+        [
+          875,
+          314
+        ],
+        [
+          866,
+          316
+        ]
+      ],
+      "floors": 1,
+      "height": 3.2,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#b9bbaa",
+      "name": "Washrooms",
+      "description": "",
+      "type": "",
+      "icon": "bath",
+      "floorNotes": [
+        {
+          "floor": 1,
+          "label": "Ground Floor",
+          "note": ""
+        }
+      ],
+      "frontPhoto": "/uploads/front_media-1797475558100-263cf1a8.jpg"
+    },
+    {
+      "id": "bldg-83",
+      "points": [
+        [
+          891,
+          301
+        ],
+        [
+          927,
+          288
+        ],
+        [
+          930,
+          298
+        ],
+        [
+          894,
+          311
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#95817b"
+    },
+    {
+      "id": "bldg-84",
+      "points": [
+        [
+          936,
+          303
+        ],
+        [
+          945,
+          302
+        ],
+        [
+          946,
+          312
+        ],
+        [
+          937,
+          313
+        ]
+      ],
+      "floors": 1,
+      "height": 3.8,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#ada092"
+    },
+    {
+      "id": "bldg-85",
+      "points": [
+        [
+          954,
+          302
+        ],
+        [
+          968,
+          298
+        ],
+        [
+          970,
+          308
+        ],
+        [
+          956,
+          312
+        ]
+      ],
+      "floors": 1,
+      "height": 4,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#a48271"
+    },
+    {
+      "id": "bldg-86",
+      "points": [
+        [
+          919,
+          335
+        ],
+        [
+          951,
+          327
+        ],
+        [
+          953,
+          337
+        ],
+        [
+          921,
+          345
+        ]
+      ],
+      "floors": 1,
+      "height": 5,
+      "roofType": "gabled",
+      "frontSide": 2,
+      "roofColor": "#c16466"
+    },
+    {
+      "id": "bldg-87",
+      "points": [
+        [
+          924,
+          373
+        ],
+        [
+          964,
+          359
+        ],
+        [
+          968,
+          372
+        ],
+        [
+          928,
+          386
+        ]
+      ],
+      "floors": 1,
+      "height": 4.8,
+      "roofType": "gabled",
+      "frontSide": 0,
+      "roofColor": "#a78675"
+    },
+    {
+      "id": "bldg-88",
+      "points": [
+        [
+          978,
+          356
+        ],
+        [
+          994,
+          350
+        ],
+        [
+          999,
+          362
+        ],
+        [
+          982,
+          368
+        ]
+      ],
+      "floors": 1,
+      "height": 4.4,
+      "roofType": "flat",
+      "frontSide": 0,
+      "roofColor": "#c3a189"
+    },
+    {
+      "id": "bldg-89",
+      "points": [
+        [
+          282,
+          296
+        ],
+        [
+          291,
+          299
+        ],
+        [
+          288,
+          308
+        ],
+        [
+          279,
+          305
+        ]
+      ],
+      "floors": 1,
+      "height": 3.6,
+      "roofType": "flat",
+      "frontSide": 2,
+      "roofColor": "#8c7f64"
+    },
+    {
+      "id": "bldg-90",
+      "points": [
+        [
+          385,
+          421
+        ],
+        [
+          394,
+          421
+        ],
+        [
+          394,
+          429
+        ],
+        [
+          385,
+          429
+        ]
+      ],
+      "floors": 1,
+      "height": 3.4,
+      "roofType": "flat",
+      "frontSide": 0,
+      "roofColor": "#7b9ca1"
+    },
+    {
+      "id": "bldg-91",
+      "points": [
+        [
+          401,
+          418
+        ],
+        [
+          414,
+          418
+        ],
+        [
+          414,
+          428
+        ],
+        [
+          401,
+          428
+        ]
+      ],
+      "floors": 1,
+      "height": 3.6,
+      "roofType": "flat",
+      "frontSide": 0,
+      "roofColor": "#bfbcac"
+    }
+  ],
+  "roads": [
+    {
+      "id": "road-main-ew",
+      "width": 8,
+      "points": [
+        [
+          136,
+          166
+        ],
+        [
+          162,
+          181
+        ],
+        [
+          222,
+          204
+        ],
+        [
+          272,
+          232
+        ],
+        [
+          306,
+          251
+        ],
+        [
+          338,
+          260
+        ],
+        [
+          446,
+          258
+        ],
+        [
+          518,
+          265
+        ],
+        [
+          592,
+          269
+        ],
+        [
+          648,
+          257
+        ],
+        [
+          752,
+          238
+        ],
+        [
+          816,
+          214
+        ],
+        [
+          848,
+          200
+        ],
+        [
+          883,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "road-south-ew",
+      "width": 8,
+      "points": [
+        [
+          123,
+          379
+        ],
+        [
+          157,
+          338
+        ],
+        [
+          192,
+          350
+        ],
+        [
+          256,
+          374
+        ],
+        [
+          282,
+          402
+        ],
+        [
+          318,
+          412
+        ],
+        [
+          524,
+          407
+        ],
+        [
+          572,
+          406
+        ],
+        [
+          618,
+          402
+        ],
+        [
+          675,
+          392
+        ]
+      ]
+    },
+    {
+      "id": "road-main-gate",
+      "width": 9,
+      "points": [
+        [
+          519,
+          474
+        ],
+        [
+          521,
+          407
+        ],
+        [
+          529,
+          336
+        ],
+        [
+          535,
+          266
+        ]
+      ]
+    },
+    {
+      "id": "road-east-central-ns",
+      "width": 8,
+      "points": [
+        [
+          592,
+          269
+        ],
+        [
+          598,
+          337
+        ],
+        [
+          600,
+          404
+        ]
+      ]
+    },
+    {
+      "id": "road-mid-ew",
+      "width": 7,
+      "points": [
+        [
+          531,
+          337
+        ],
+        [
+          600,
+          337
+        ],
+        [
+          690,
+          334
+        ],
+        [
+          792,
+          315
+        ],
+        [
+          880,
+          295
+        ],
+        [
+          955,
+          268
+        ]
+      ]
+    },
+    {
+      "id": "road-far-east-ns",
+      "width": 8,
+      "points": [
+        [
+          848,
+          200
+        ],
+        [
+          880,
+          295
+        ],
+        [
+          910,
+          382
+        ],
+        [
+          952,
+          366
+        ],
+        [
+          998,
+          348
+        ]
+      ]
+    },
+    {
+      "id": "road-west-ns",
+      "width": 6,
+      "points": [
+        [
+          157,
+          338
+        ],
+        [
+          168,
+          296
+        ],
+        [
+          182,
+          235
+        ],
+        [
+          188,
+          215
+        ]
+      ]
+    },
+    {
+      "id": "road-far-west",
+      "width": 6,
+      "points": [
+        [
+          71,
+          278
+        ],
+        [
+          146,
+          304
+        ],
+        [
+          168,
+          296
+        ],
+        [
+          208,
+          325
+        ],
+        [
+          278,
+          335
+        ],
+        [
+          298,
+          324
+        ]
+      ]
+    },
+    {
+      "id": "road-central-west-ns",
+      "width": 7,
+      "points": [
+        [
+          446,
+          258
+        ],
+        [
+          446,
+          330
+        ],
+        [
+          451,
+          407
+        ]
+      ]
+    },
+    {
+      "id": "road-mid-west-ns",
+      "width": 6,
+      "points": [
+        [
+          352,
+          260
+        ],
+        [
+          354,
+          332
+        ],
+        [
+          356,
+          408
+        ]
+      ]
+    },
+    {
+      "id": "road-perimeter",
+      "width": 8,
+      "closed": true,
+      "points": [
+        [
+          244,
+          17
+        ],
+        [
+          340,
+          15
+        ],
+        [
+          436,
+          15
+        ],
+        [
+          460,
+          34
+        ],
+        [
+          492,
+          58
+        ],
+        [
+          542,
+          84
+        ],
+        [
+          604,
+          104
+        ],
+        [
+          684,
+          114
+        ],
+        [
+          776,
+          120
+        ],
+        [
+          825,
+          126
+        ],
+        [
+          860,
+          154
+        ],
+        [
+          904,
+          198
+        ],
+        [
+          946,
+          245
+        ],
+        [
+          982,
+          292
+        ],
+        [
+          1004,
+          336
+        ],
+        [
+          1007,
+          358
+        ],
+        [
+          994,
+          372
+        ],
+        [
+          946,
+          390
+        ],
+        [
+          860,
+          418
+        ],
+        [
+          760,
+          446
+        ],
+        [
+          654,
+          466
+        ],
+        [
+          568,
+          476
+        ],
+        [
+          490,
+          477
+        ],
+        [
+          394,
+          465
+        ],
+        [
+          292,
+          438
+        ],
+        [
+          194,
+          406
+        ],
+        [
+          104,
+          374
+        ],
+        [
+          24,
+          344
+        ],
+        [
+          16,
+          334
+        ],
+        [
+          26,
+          300
+        ],
+        [
+          56,
+          262
+        ],
+        [
+          98,
+          212
+        ],
+        [
+          134,
+          166
+        ],
+        [
+          134,
+          148
+        ],
+        [
+          127,
+          138
+        ],
+        [
+          146,
+          100
+        ],
+        [
+          164,
+          68
+        ],
+        [
+          184,
+          52
+        ],
+        [
+          204,
+          50
+        ],
+        [
+          224,
+          36
+        ]
+      ]
+    }
+  ],
+  "footpaths": [
+    {
+      "id": "path-nw-diag",
+      "width": 3,
+      "points": [
+        [
+          224,
+          99
+        ],
+        [
+          282,
+          147
+        ],
+        [
+          340,
+          192
+        ],
+        [
+          372,
+          216
+        ],
+        [
+          390,
+          247
+        ]
+      ]
+    },
+    {
+      "id": "path-sw-link",
+      "width": 3,
+      "points": [
+        [
+          186,
+          216
+        ],
+        [
+          232,
+          240
+        ],
+        [
+          246,
+          250
+        ],
+        [
+          238,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "path-ne-diag",
+      "width": 3,
+      "points": [
+        [
+          800,
+          246
+        ],
+        [
+          839,
+          255
+        ],
+        [
+          852,
+          232
+        ]
+      ]
+    },
+    {
+      "id": "path-central-plaza",
+      "width": 4,
+      "points": [
+        [
+          521,
+          407
+        ],
+        [
+          527,
+          366
+        ],
+        [
+          531,
+          337
+        ]
+      ]
+    }
+  ],
+  "parking": [
+    {
+      "id": "park-north-lot",
+      "color": "#a8abb0",
+      "points": [
+        [
+          554,
+          209
+        ],
+        [
+          605,
+          210
+        ],
+        [
+          620,
+          250
+        ],
+        [
+          614,
+          255
+        ],
+        [
+          553,
+          253
+        ]
+      ]
+    },
+    {
+      "id": "park-sw-lot",
+      "color": "#9b9b99",
+      "points": [
+        [
+          176,
+          320
+        ],
+        [
+          229,
+          336
+        ],
+        [
+          222,
+          356
+        ],
+        [
+          172,
+          337
+        ]
+      ]
+    },
+    {
+      "id": "park-south-west-strip",
+      "color": "#94928e",
+      "points": [
+        [
+          275,
+          404
+        ],
+        [
+          325,
+          418
+        ],
+        [
+          375,
+          417
+        ],
+        [
+          375,
+          438
+        ],
+        [
+          274,
+          421
+        ]
+      ]
+    },
+    {
+      "id": "park-track-west",
+      "color": "#b2b0aa",
+      "points": [
+        [
+          601,
+          346
+        ],
+        [
+          628,
+          346
+        ],
+        [
+          630,
+          396
+        ],
+        [
+          602,
+          396
+        ]
+      ]
+    },
+    {
+      "id": "park-c-west",
+      "color": "#9e988f",
+      "points": [
+        [
+          212,
+          206
+        ],
+        [
+          235,
+          213
+        ],
+        [
+          230,
+          227
+        ],
+        [
+          208,
+          220
+        ]
+      ]
+    },
+    {
+      "id": "park-teal-yard",
+      "color": "#c9c8c4",
+      "points": [
+        [
+          286,
+          177
+        ],
+        [
+          305,
+          193
+        ],
+        [
+          291,
+          208
+        ],
+        [
+          272,
+          191
+        ]
+      ]
+    }
+  ],
+  "runningTrack": {
+    "id": "running-track",
+    "cx": 768,
+    "cy": 388,
+    "straightHalf": 52,
+    "outerRadius": 41.5,
+    "innerRadius": 30.5,
+    "rotationDeg": -10.5,
+    "trackColor": "#c49464",
+    "infieldColor": "#4f7d32"
+  },
+  "sportsCourts": [
+    {
+      "id": "court-basketball-1",
+      "color": "#696e7a",
+      "accent": "#cc5959",
+      "points": [
+        [
+          538,
+          420
+        ],
+        [
+          557,
+          420
+        ],
+        [
+          557,
+          454
+        ],
+        [
+          538,
+          454
+        ]
+      ]
+    },
+    {
+      "id": "court-basketball-2",
+      "color": "#696e7a",
+      "accent": "#cc5959",
+      "points": [
+        [
+          559,
+          420
+        ],
+        [
+          589,
+          420
+        ],
+        [
+          589,
+          436
+        ],
+        [
+          559,
+          436
+        ]
+      ]
+    },
+    {
+      "id": "court-basketball-3",
+      "color": "#696e7a",
+      "accent": "#cc5959",
+      "points": [
+        [
+          559,
+          438
+        ],
+        [
+          589,
+          438
+        ],
+        [
+          589,
+          454
+        ],
+        [
+          559,
+          454
+        ]
+      ]
+    },
+    {
+      "id": "court-netball-1",
+      "color": "#70747d",
+      "accent": "#c86262",
+      "points": [
+        [
+          591,
+          420
+        ],
+        [
+          612,
+          420
+        ],
+        [
+          612,
+          431
+        ],
+        [
+          591,
+          431
+        ]
+      ]
+    },
+    {
+      "id": "court-netball-2",
+      "color": "#70747d",
+      "accent": "#c86262",
+      "points": [
+        [
+          591,
+          432
+        ],
+        [
+          612,
+          432
+        ],
+        [
+          612,
+          443
+        ],
+        [
+          591,
+          443
+        ]
+      ]
+    },
+    {
+      "id": "court-netball-3",
+      "color": "#70747d",
+      "accent": "#c86262",
+      "points": [
+        [
+          591,
+          444
+        ],
+        [
+          612,
+          444
+        ],
+        [
+          612,
+          455
+        ],
+        [
+          591,
+          455
+        ]
+      ]
+    },
+    {
+      "id": "court-volleyball-tan",
+      "color": "#c9a476",
+      "accent": "#e8d2b0",
+      "points": [
+        [
+          613,
+          420
+        ],
+        [
+          644,
+          420
+        ],
+        [
+          644,
+          454
+        ],
+        [
+          613,
+          454
+        ]
+      ]
+    },
+    {
+      "id": "court-ne-blue",
+      "color": "#456b96",
+      "accent": "#9eb8d6",
+      "points": [
+        [
+          810,
+          185
+        ],
+        [
+          821,
+          184
+        ],
+        [
+          825,
+          202
+        ],
+        [
+          814,
+          203
+        ]
+      ]
+    }
+  ],
+  "bareEarth": [
+    {
+      "id": "earth-ne-main",
+      "color": "#9d6a56",
+      "points": [
+        [
+          679,
+          126
+        ],
+        [
+          711,
+          128
+        ],
+        [
+          716,
+          169
+        ],
+        [
+          736,
+          167
+        ],
+        [
+          732,
+          131
+        ],
+        [
+          750,
+          132
+        ],
+        [
+          759,
+          200
+        ],
+        [
+          694,
+          203
+        ]
+      ]
+    },
+    {
+      "id": "earth-nc-yard",
+      "color": "#b47349",
+      "points": [
+        [
+          613,
+          200
+        ],
+        [
+          624,
+          193
+        ],
+        [
+          651,
+          203
+        ],
+        [
+          675,
+          204
+        ],
+        [
+          672,
+          226
+        ],
+        [
+          618,
+          233
+        ],
+        [
+          611,
+          210
+        ]
+      ]
+    },
+    {
+      "id": "earth-south-courts",
+      "color": "#b67e4d",
+      "points": [
+        [
+          644,
+          405
+        ],
+        [
+          674,
+          400
+        ],
+        [
+          682,
+          442
+        ],
+        [
+          645,
+          451
+        ]
+      ]
+    },
+    {
+      "id": "earth-north-pad",
+      "color": "#947864",
+      "points": [
+        [
+          612,
+          118
+        ],
+        [
+          643,
+          120
+        ],
+        [
+          644,
+          193
+        ],
+        [
+          620,
+          192
+        ]
+      ]
+    },
+    {
+      "id": "earth-east-strip",
+      "color": "#a87e62",
+      "points": [
+        [
+          884,
+          264
+        ],
+        [
+          928,
+          243
+        ],
+        [
+          934,
+          253
+        ],
+        [
+          889,
+          274
+        ]
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "x": 683,
+      "y": 219,
+      "radius": 4.7
+    },
+    {
+      "x": 723,
+      "y": 209,
+      "radius": 4.7
+    },
+    {
+      "x": 375,
+      "y": 205,
+      "radius": 4.1
+    },
+    {
+      "x": 737,
+      "y": 213,
+      "radius": 5.4
+    },
+    {
+      "x": 941,
+      "y": 297,
+      "radius": 4.5
+    },
+    {
+      "x": 883,
+      "y": 339,
+      "radius": 4.1
+    },
+    {
+      "x": 351,
+      "y": 441,
+      "radius": 4.1
+    },
+    {
+      "x": 713,
+      "y": 211,
+      "radius": 4.1
+    },
+    {
+      "x": 293,
+      "y": 219,
+      "radius": 4
+    },
+    {
+      "x": 133,
+      "y": 243,
+      "radius": 3.7
+    },
+    {
+      "x": 411,
+      "y": 375,
+      "radius": 3.9
+    },
+    {
+      "x": 147,
+      "y": 113,
+      "radius": 3.5
+    },
+    {
+      "x": 435,
+      "y": 337,
+      "radius": 3.8
+    },
+    {
+      "x": 499,
+      "y": 221,
+      "radius": 3.7
+    },
+    {
+      "x": 303,
+      "y": 211,
+      "radius": 3.7
+    },
+    {
+      "x": 675,
+      "y": 223,
+      "radius": 3.4
+    },
+    {
+      "x": 463,
+      "y": 201,
+      "radius": 3.4
+    },
+    {
+      "x": 441,
+      "y": 425,
+      "radius": 3.3
+    },
+    {
+      "x": 143,
+      "y": 121,
+      "radius": 3.3
+    },
+    {
+      "x": 699,
+      "y": 447,
+      "radius": 3.7
+    },
+    {
+      "x": 151,
+      "y": 105,
+      "radius": 3.5
+    },
+    {
+      "x": 619,
+      "y": 277,
+      "radius": 3.2
+    },
+    {
+      "x": 375,
+      "y": 453,
+      "radius": 3.2
+    },
+    {
+      "x": 439,
+      "y": 363,
+      "radius": 4
+    },
+    {
+      "x": 805,
+      "y": 145,
+      "radius": 3.4
+    },
+    {
+      "x": 969,
+      "y": 291,
+      "radius": 3.3
+    },
+    {
+      "x": 139,
+      "y": 129,
+      "radius": 3.1
+    },
+    {
+      "x": 59,
+      "y": 281,
+      "radius": 3.4
+    },
+    {
+      "x": 547,
+      "y": 463,
+      "radius": 3.2
+    },
+    {
+      "x": 433,
+      "y": 317,
+      "radius": 3.2
+    },
+    {
+      "x": 745,
+      "y": 217,
+      "radius": 3.7
+    },
+    {
+      "x": 159,
+      "y": 93,
+      "radius": 3.4
+    },
+    {
+      "x": 295,
+      "y": 335,
+      "radius": 3.2
+    },
+    {
+      "x": 485,
+      "y": 213,
+      "radius": 3.1
+    },
+    {
+      "x": 109,
+      "y": 213,
+      "radius": 3.1
+    },
+    {
+      "x": 821,
+      "y": 141,
+      "radius": 3.1
+    },
+    {
+      "x": 397,
+      "y": 211,
+      "radius": 2.9
+    },
+    {
+      "x": 487,
+      "y": 225,
+      "radius": 2.8
+    },
+    {
+      "x": 425,
+      "y": 363,
+      "radius": 3.4
+    },
+    {
+      "x": 207,
+      "y": 79,
+      "radius": 3.2
+    },
+    {
+      "x": 215,
+      "y": 51,
+      "radius": 3.1
+    },
+    {
+      "x": 75,
+      "y": 253,
+      "radius": 2.9
+    },
+    {
+      "x": 765,
+      "y": 203,
+      "radius": 3.6
+    },
+    {
+      "x": 315,
+      "y": 33,
+      "radius": 3.3
+    },
+    {
+      "x": 147,
+      "y": 161,
+      "radius": 3.1
+    },
+    {
+      "x": 277,
+      "y": 327,
+      "radius": 2.9
+    },
+    {
+      "x": 433,
+      "y": 399,
+      "radius": 3.6
+    },
+    {
+      "x": 749,
+      "y": 335,
+      "radius": 3.3
+    },
+    {
+      "x": 147,
+      "y": 151,
+      "radius": 3
+    },
+    {
+      "x": 189,
+      "y": 61,
+      "radius": 3.5
+    },
+    {
+      "x": 411,
+      "y": 213,
+      "radius": 3.1
+    },
+    {
+      "x": 237,
+      "y": 339,
+      "radius": 3.1
+    },
+    {
+      "x": 741,
+      "y": 205,
+      "radius": 3.4
+    },
+    {
+      "x": 423,
+      "y": 423,
+      "radius": 3
+    },
+    {
+      "x": 237,
+      "y": 311,
+      "radius": 3
+    },
+    {
+      "x": 409,
+      "y": 365,
+      "radius": 3.4
+    },
+    {
+      "x": 975,
+      "y": 369,
+      "radius": 3.2
+    },
+    {
+      "x": 423,
+      "y": 389,
+      "radius": 3.1
+    },
+    {
+      "x": 553,
+      "y": 349,
+      "radius": 3
+    },
+    {
+      "x": 851,
+      "y": 175,
+      "radius": 2.9
+    },
+    {
+      "x": 347,
+      "y": 355,
+      "radius": 2.9
+    },
+    {
+      "x": 771,
+      "y": 333,
+      "radius": 3.1
+    },
+    {
+      "x": 329,
+      "y": 395,
+      "radius": 2.9
+    },
+    {
+      "x": 603,
+      "y": 279,
+      "radius": 2.8
+    },
+    {
+      "x": 441,
+      "y": 385,
+      "radius": 2.8
+    },
+    {
+      "x": 413,
+      "y": 403,
+      "radius": 2.8
+    },
+    {
+      "x": 135,
+      "y": 185,
+      "radius": 2.8
+    },
+    {
+      "x": 355,
+      "y": 25,
+      "radius": 3.3
+    },
+    {
+      "x": 705,
+      "y": 345,
+      "radius": 2.9
+    },
+    {
+      "x": 171,
+      "y": 329,
+      "radius": 2.9
+    },
+    {
+      "x": 575,
+      "y": 373,
+      "radius": 3
+    },
+    {
+      "x": 573,
+      "y": 359,
+      "radius": 3
+    },
+    {
+      "x": 31,
+      "y": 333,
+      "radius": 2.9
+    },
+    {
+      "x": 219,
+      "y": 97,
+      "radius": 3.2
+    },
+    {
+      "x": 345,
+      "y": 403,
+      "radius": 3.1
+    },
+    {
+      "x": 211,
+      "y": 65,
+      "radius": 2.8
+    },
+    {
+      "x": 143,
+      "y": 339,
+      "radius": 2.8
+    },
+    {
+      "x": 339,
+      "y": 437,
+      "radius": 2.9
+    },
+    {
+      "x": 809,
+      "y": 327,
+      "radius": 2.8
+    },
+    {
+      "x": 931,
+      "y": 313,
+      "radius": 2.8
+    },
+    {
+      "x": 347,
+      "y": 21,
+      "radius": 2.8
+    },
+    {
+      "x": 720.7,
+      "y": 219.5,
+      "radius": 5.2
+    },
+    {
+      "x": 708.9,
+      "y": 225.3,
+      "radius": 5.2
+    },
+    {
+      "x": 693.7,
+      "y": 226.3,
+      "radius": 5.2
+    },
+    {
+      "x": 740.8,
+      "y": 224.9,
+      "radius": 5.2
+    }
+  ],
+  "cars": [],
+  "humans": [],
+  "trashBins": [],
+  "gates": [],
+  "waterBodies": [
+    {
+      "id": "water-ucu-pond",
+      "name": "UCU Campus Pond",
+      "waterColor": "#2aa3dc",
+      "deepColor": "#176fa8",
+      "bankColor": "#cbbba0",
+      "points": [
+        [
+          472,
+          434
+        ],
+        [
+          482,
+          431
+        ],
+        [
+          493,
+          433
+        ],
+        [
+          499,
+          439
+        ],
+        [
+          501,
+          447
+        ],
+        [
+          497,
+          455
+        ],
+        [
+          489,
+          460
+        ],
+        [
+          478,
+          460
+        ],
+        [
+          469,
+          455
+        ],
+        [
+          466,
+          448
+        ],
+        [
+          467,
+          440
+        ]
+      ]
+    }
+  ]
+}

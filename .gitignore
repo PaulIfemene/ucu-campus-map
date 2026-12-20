@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local secrets (NEVER commit .env to GitHub!)
+.env
+.env.local
+.env.*.local
+
+# Local Netlify CLI cache
+.netlify/
+
+# Local SQLite database & dev upload working copy
+# (Published snapshots are exported cleanly to public/data/ and public/uploads/ via `npm run sync:static`)
+server-data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
